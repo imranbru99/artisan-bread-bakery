@@ -251,5 +251,7 @@ Staff: bakery and load updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
